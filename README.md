@@ -7,7 +7,8 @@ estimate reported in the article and in Online Resource 1 (the appendix).
 
 | Path | Contents |
 |---|---|
-| `data/` | Analysis data (UTF-8 CSV, some gzip-compressed). [`data/README.md`](data/README.md) describes every file, unit and key. |
+| `data.zip.001`, `data.zip.002`, … | The analysis data (UTF-8 CSV, some gzip-compressed), as one zip archive split into parts under 24 MB. `data.zip.sha256` holds the checksum of the joined archive. Extracting it creates `data/`. |
+| [`data_README.md`](data_README.md) | Description of every data file, unit and key (also included as `data/README.md`). |
 | `code/` | Estimation, figure and text-reconstruction scripts (listed below). |
 | `ESM_2.zip` | Online Resource 2. `code/replicate_from_csv.py` reads its estimation modules (`revisions/`) directly from this archive, so keep it in this directory under this name. It also holds the archived upstream pipeline that built the data from the speech corpus. |
 | `replication_results/`, `results/` | Outputs of the estimation scripts as used in the article. A rerun reproduces these files byte for byte. |
@@ -18,12 +19,21 @@ estimate reported in the article and in Online Resource 1 (the appendix).
 
 Python 3.11 with `numpy`, `pandas`, `scipy`, `statsmodels`, `linearmodels`, `pyhdfe`, `threadpoolctl` and `matplotlib`.
 Rebuilding the text measures also requires `scikit-learn`; the optional embedding check requires `torch`,
-`transformers`, `sentence-transformers` and `huggingface-hub` (versions in `data/README.md`). Everything runs offline
+`transformers`, `sentence-transformers` and `huggingface-hub` (versions in `data_README.md`). Everything runs offline
 on a standard CPU; the three estimation scripts take about a minute together.
 
 ## Reproducing the article
 
-Run from this directory:
+First rebuild `data/` from the split archive (this checks the checksum and extracts the data):
+
+```sh
+python code/join_data.py
+```
+
+Alternatively, open `data.zip.001` with 7-Zip, or join the parts manually (`cat data.zip.0* > data.zip` on macOS or
+Linux; `copy /b data.zip.001+data.zip.002+… data.zip` on Windows) and extract `data.zip` here.
+
+Then run from this directory:
 
 ```sh
 python code/replicate_from_csv.py      # Sections 3.1 and 4.1-4.3 -> replication_results/
@@ -46,7 +56,7 @@ python code/replicate_from_csv.py --text-results text_results
 
 `code/chair_classification/` holds the chair classification and national-statement segmentation routines used by
 the text script. `code/apply_speaker_update_20261127.py` records the 27 November 2026 correction of six cells in the
-data (see `data/README.md`); it reads the upstream speech corpus and is not needed to reproduce the estimates.
+data (see `data_README.md`); it reads the upstream speech corpus and is not needed to reproduce the estimates.
 
 ## Where each result comes from
 
@@ -106,4 +116,4 @@ Speech and meeting records: The UNSC Meetings and Speeches v6.0. Cabinet rank: W
 records. Resolution texts and vote dates: CR-UNSC (https://doi.org/10.5281/zenodo.18771597). Meeting outcomes: Dag
 Hammarskjöld Library meetings and outcomes tables. Draft submitters: UN Digital Library. Negotiating leads: UNSCRA.
 Formal meeting and consultation days: annual reports of the Security Council. Full citations are in the article's
-reference list and in `data/README.md`.
+reference list and in `data_README.md`.
