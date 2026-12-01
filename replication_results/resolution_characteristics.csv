@@ -1,21 +1,17 @@
 sample,chair,metric,numerator,n,value
-全採択標本,その他,議長国が主導と特定／全決議（2008–23）,59.0,808,0.07301980198019802
-全採択標本,その他,議長国が主導／主導国判明（2008–23）,59.0,620,0.09516129032258064
-全採択標本,その他,主導国不明（2008–23）,188.0,808,0.23267326732673269
-全採択標本,その他,分野別決議（2008–23）,55.0,808,0.06806930693069307
-全採択標本,その他,記載提出者数の中央値（2008–23）,,767,1.0
-全採択標本,閣僚等,議長国が主導と特定／全決議（2008–23）,40.0,65,0.6153846153846154
-全採択標本,閣僚等,議長国が主導／主導国判明（2008–23）,40.0,57,0.7017543859649122
-全採択標本,閣僚等,主導国不明（2008–23）,8.0,65,0.12307692307692308
-全採択標本,閣僚等,分野別決議（2008–23）,36.0,65,0.5538461538461539
-全採択標本,閣僚等,記載提出者数の中央値（2008–23）,,60,17.5
-原稿の焦点会合,その他,議長国が主導と特定／全決議（2008–23）,13.0,49,0.2653061224489796
-原稿の焦点会合,その他,議長国が主導／主導国判明（2008–23）,13.0,45,0.28888888888888886
-原稿の焦点会合,その他,主導国不明（2008–23）,4.0,49,0.08163265306122448
-原稿の焦点会合,その他,分野別決議（2008–23）,12.0,49,0.24489795918367346
-原稿の焦点会合,その他,記載提出者数の中央値（2008–23）,,47,2.0
-原稿の焦点会合,閣僚等,議長国が主導と特定／全決議（2008–23）,38.0,44,0.8636363636363636
-原稿の焦点会合,閣僚等,議長国が主導／主導国判明（2008–23）,38.0,44,0.8636363636363636
-原稿の焦点会合,閣僚等,主導国不明（2008–23）,0.0,44,0.0
-原稿の焦点会合,閣僚等,分野別決議（2008–23）,32.0,44,0.7272727272727273
-原稿の焦点会合,閣僚等,記載提出者数の中央値（2008–23）,,42,34.0
+all adopted resolutions,other,"presiding state identified as lead / all resolutions, 2008-2023",59.0,808,0.07301980198019802
+all adopted resolutions,other,"presiding state lead / resolutions with an identified lead, 2008-2023",59.0,620,0.09516129032258064
+all adopted resolutions,other,"thematic resolutions, 2008-2023",55.0,808,0.06806930693069307
+all adopted resolutions,other,"median number of listed submitters, 2008-2023",,767,1.0
+all adopted resolutions,senior,"presiding state identified as lead / all resolutions, 2008-2023",40.0,65,0.6153846153846154
+all adopted resolutions,senior,"presiding state lead / resolutions with an identified lead, 2008-2023",40.0,57,0.7017543859649122
+all adopted resolutions,senior,"thematic resolutions, 2008-2023",36.0,65,0.5538461538461539
+all adopted resolutions,senior,"median number of listed submitters, 2008-2023",,60,17.5
+focal meetings,other,"presiding state identified as lead / all resolutions, 2008-2023",13.0,49,0.2653061224489796
+focal meetings,other,"presiding state lead / resolutions with an identified lead, 2008-2023",13.0,45,0.28888888888888886
+focal meetings,other,"thematic resolutions, 2008-2023",12.0,49,0.24489795918367346
+focal meetings,other,"median number of listed submitters, 2008-2023",,47,2.0
+focal meetings,senior,"presiding state identified as lead / all resolutions, 2008-2023",38.0,44,0.8636363636363636
+focal meetings,senior,"presiding state lead / resolutions with an identified lead, 2008-2023",38.0,44,0.8636363636363636
+focal meetings,senior,"thematic resolutions, 2008-2023",32.0,44,0.7272727272727273
+focal meetings,senior,"median number of listed submitters, 2008-2023",,42,34.0

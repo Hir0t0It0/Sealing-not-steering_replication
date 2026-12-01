@@ -8,7 +8,7 @@ No model here absorbs the format of the meeting or of the adopting sitting: the 
 format is classified by who speaks, and a senior chair changes who speaks, so a format
 effect would absorb part of the mechanism under study.
 
-Run from revised_manuscript2:  python -B code/estimate_sections45.py
+Run from the package root:  python code/estimate_sections45.py
 Inputs: data/ (release CSVs, with the 27 November speaker update applied) and
 analysis2/data/part3 is not needed. Outputs go to results/.
 """
@@ -132,7 +132,7 @@ def participation(f):
 
 # ---------------------------------------------------------------- Section 5
 def reporting_clause(raw):
-    """Numbered operative paragraph that asks for a report, briefing or update (revised_manuscript2 rule)."""
+    """Numbered operative paragraph that asks for a report, briefing or update (rule used in Section 5)."""
     paras = re.split(r"(?:^|\n)\s*\d{1,3}\s*\.\s+", raw)
     if len(paras) < 2:
         return None, ""

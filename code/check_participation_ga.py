@@ -5,8 +5,8 @@ for a focal meeting if any of its sittings falls on those dates. Three checks fo
   ga_control   the Section 4.4 models with ga_debate added as a control
   ga_excluded  the same models after dropping meetings held during the general debate
   ga_split     separate senior-chair differences inside and outside the general debate
-Run from revised_manuscript2 after code/estimate_sections45.py:
-    python -B code/check_participation_ga.py   ->  results/participation_ga.csv
+Run from the package root after code/estimate_sections45.py:
+    python code/check_participation_ga.py   ->  results/participation_ga.csv
 """
 from pathlib import Path
 

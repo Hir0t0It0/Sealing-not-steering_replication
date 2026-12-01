@@ -11,7 +11,7 @@ from sources/exhibits.json, which code/build_exhibits.py writes from the
 estimate files, so the figures show exactly the values the tables showed.
 
 Output: figures/Fig2.png ... Fig6.png (600 dpi) and matching PDFs.
-Run from revised_manuscript2:  python -B code/build_result_figures.py
+Run from the package root:  python code/build_result_figures.py
 """
 import json
 import re
@@ -189,23 +189,23 @@ def adoption_figure(groups, name, xlim_a, ticks_a, xlim_b, ticks_b, height, lege
 
 # Fig. 3 (Section 4.2): adoption at the focal meeting ---------------------------
 def fig3():
-    rows_ = adoption_rows("全期間・UNDL提出国", [
-        ("決議または議長声明", "Resolution or presidential\nstatement"),
-        ("全決議", "Any resolution"),
-        ("議長声明のみ", "Presidential statement only")])
+    rows_ = adoption_rows("submitters, 1990-2026", [
+        ("resolution or presidential statement", "Resolution or presidential\nstatement"),
+        ("any resolution", "Any resolution"),
+        ("presidential statement only", "Presidential statement only")])
     adoption_figure([(None, rows_)], "Fig3", (-6, 45), [0, 10, 20, 30, 40], (-4, 36), [0, 10, 20, 30], 2.0,
                     legend_loc="center right")
 
 
 # Fig. 4 (Section 4.3): resolutions by draft submitter and negotiating lead -----
 def fig4():
-    submit = adoption_rows("全期間・UNDL提出国", [
-        ("議長国を確認", "Presiding state submitted"),
-        ("他のみ確認", "Other submitters only"),
-        ("記載不明", "Submitter unknown")])
-    lead = adoption_rows("2008–2023・UNSCRA交渉主導国", [
-        ("議長国を確認", "Presiding state among leads"),
-        ("他のみ確認", "Other leads only")])
+    submit = adoption_rows("submitters, 1990-2026", [
+        ("presiding state", "Presiding state submitted"),
+        ("other only", "Other submitters only"),
+        ("unknown", "Submitter unknown")])
+    lead = adoption_rows("UNSCRA leads, 2008-2023", [
+        ("presiding state", "Presiding state among leads"),
+        ("other only", "Other leads only")])
     adoption_figure([("By draft submitter, 1990–2026", submit),
                      ("By negotiating lead (UNSCRA), 2008–2023", lead)],
                     "Fig4", (-2, 16), [0, 5, 10, 15], (-4, 19), [0, 5, 10, 15], 3.2)
