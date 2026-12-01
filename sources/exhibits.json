@@ -1,0 +1,211 @@
+{
+ "tables": {
+  "roles": {
+   "number": 1,
+   "caption": "Increase in related discussions before the focal meeting, by representative role",
+   "rows": [
+    [
+     "Representation at the focal meeting",
+     "All discussions",
+     "No adopted product"
+    ],
+    [
+     "Senior chair vs. senior attendee",
+     "0.138 [0.059, 0.217]",
+     "0.119 [0.017, 0.222]"
+    ],
+    [
+     "Senior chair vs. no senior record",
+     "0.106 [0.039, 0.173]",
+     "0.076 [−0.013, 0.164]"
+    ],
+    [
+     "Senior attendee vs. no senior record",
+     "−0.032 [−0.089, 0.024]",
+     "−0.044 [−0.101, 0.014]"
+    ],
+    [
+     "Senior chair vs. resident chair",
+     "0.118 [0.051, 0.186]",
+     "0.087 [−0.003, 0.177]"
+    ]
+   ],
+   "widths": [
+    65,
+    47,
+    48
+   ],
+   "note": "Cells give differences in log(1 + count) with 95% intervals clustered by chair country. The rise compares quarter −1 with the mean of quarters −8 to −2. Models adjust for topic and meeting format by thematic status. The first three rows share 3,125 meetings (2,712 without a product). Confirmed-chair samples contain 3,095 and 2,688 meetings, respectively. No senior record indicates no identified senior intervention or chair."
+  },
+  "sponsorship": {
+   "number": 2,
+   "caption": "Adoption at the focal meeting and identification of draft submitters",
+   "rows": [
+    [
+     "Outcome at focal meeting",
+     "Other chairs (%)",
+     "Senior chairs (%)",
+     "Adjusted difference [95% CI], pp"
+    ],
+    [
+     "Resolution, presiding state submitted",
+     "1.44",
+     "9.68",
+     "7.60 [4.04, 11.17]"
+    ],
+    [
+     "Resolution, other submitters only",
+     "1.99",
+     "0.92",
+     "−0.97 [−2.08, 0.14]"
+    ],
+    [
+     "Resolution, submitter unknown",
+     "1.50",
+     "3.92",
+     "2.37 [0.68, 4.05]"
+    ],
+    [
+     "Any resolution",
+     "4.93",
+     "14.52",
+     "9.00 [5.04, 12.96]"
+    ],
+    [
+     "Presidential statement only",
+     "3.43",
+     "23.73",
+     "17.76 [13.84, 21.67]"
+    ],
+    [
+     "Either product",
+     "8.36",
+     "38.25",
+     "26.75 [21.56, 31.95]"
+    ]
+   ],
+   "widths": [
+    63,
+    28,
+    28,
+    41
+   ],
+   "note": "There are 434 senior-chaired and 3,063 other meetings. Percentages are unadjusted. Adjusted differences are percentage points (pp) with 95% intervals, clustered by chair country and calendar year-month. Cases without an identified draft submitter form a separate category. A presidential statement without a resolution counts toward either product."
+  },
+  "participation": {
+   "number": 3,
+   "caption": "Senior representation of other governments at the focal meeting",
+   "rows": [
+    [
+     "Outcome at the focal meeting",
+     "Other chairs",
+     "Senior chairs",
+     "Within presidency month",
+     "Adding agenda heading"
+    ],
+    [
+     "Other states with a senior officeholder",
+     "0.21",
+     "3.49",
+     "3.29 [2.49, 4.08]",
+     "3.19 [2.38, 4.00]"
+    ],
+    [
+     " Council members",
+     "0.03",
+     "1.91",
+     "1.84 [1.36, 2.32]",
+     "1.83 [1.34, 2.32]"
+    ],
+    [
+     " Nonmembers",
+     "0.18",
+     "1.58",
+     "1.44 [1.02, 1.87]",
+     "1.36 [0.95, 1.77]"
+    ],
+    [
+     "At least one other senior state (pp)",
+     "15.4",
+     "64.1",
+     "49.7 [44.2, 55.1]",
+     "49.6 [43.1, 56.2]"
+    ],
+    [
+     "Nonmember states taking the floor",
+     "4.40",
+     "19.35",
+     "16.09 [13.41, 18.77]",
+     "8.77 [6.29, 11.25]"
+    ],
+    [
+     "Nonpresiding Council member sends a senior officeholder (pp)",
+     "0.2",
+     "13.6",
+     "13.2 [11.3, 15.1]",
+     "13.1 [11.1, 15.1]"
+    ]
+   ],
+   "widths": [
+    52,
+    18,
+    18,
+    36,
+    36
+   ],
+   "note": "The first five rows use the 3,497 focal meetings (434 senior-chaired). Counts cover all sittings of a numbered meeting and exclude the presiding state. A senior officeholder is a head of state or government or a core cabinet member with a recorded intervention. The last row uses 48,958 observations of nonpresiding Council members and adds country-by-year effects; its intervals cluster by meeting. Other intervals cluster by presiding country (114 clusters). Columns 2 and 3 are unadjusted means. The last two columns give adjusted differences with 95% intervals. The meeting format is not held fixed because formats are defined by who participates."
+  },
+  "citations": {
+   "number": 4,
+   "caption": "Later citations of resolutions adopted under senior chairs",
+   "rows": [
+    [
+     "Outcome, log(1 + count)",
+     "No adjustment",
+     "Year",
+     "Adding adopting president",
+     "Adding agenda heading"
+    ],
+    [
+     "Other citing states, 1 year",
+     "0.87 [0.55, 1.19]",
+     "0.79 [0.47, 1.11]",
+     "0.80 [0.47, 1.13]",
+     "0.13 [−0.15, 0.42]"
+    ],
+    [
+     "Other citing states, 3 years",
+     "1.12 [0.78, 1.46]",
+     "1.03 [0.69, 1.36]",
+     "1.05 [0.70, 1.40]",
+     "0.27 [−0.00, 0.54]"
+    ],
+    [
+     "Citing interventions by other participants, 3 years",
+     "1.35 [0.90, 1.80]",
+     "1.22 [0.80, 1.64]",
+     "1.25 [0.81, 1.68]",
+     "0.37 [0.01, 0.73]"
+    ],
+    [
+     "Adopting state’s citing interventions, 1 year",
+     "0.54 [0.35, 0.73]",
+     "0.52 [0.34, 0.70]",
+     "0.55 [0.37, 0.73]",
+     "0.32 [0.14, 0.50]"
+    ]
+   ],
+   "widths": [
+    40,
+    30,
+    30,
+    31,
+    31
+   ],
+   "note": "Cells give senior-chair differences with 95% intervals clustered by adopting president (116 clusters; 115 for three-year outcomes). Columns add fixed effects cumulatively. One-year outcomes use 2,084 resolutions (108 adopted under senior chairs), three-year outcomes 1,989 (107). Unadjusted means for senior and other chairs: other citing states 10.0 and 3.1 (one year) and 14.9 and 3.8 (three years); citing interventions by other participants 38.9 and 8.2; adopting-state interventions 1.9 and 0.3. The format of the adopting sitting is not held fixed."
+  }
+ },
+ "figures": {
+  "1": "Fig. 1 Related Security Council discussions before and after the focal meeting. Estimates give senior-chair differences in log(1 + related meetings), relative to pooled quarters −8 through −5. The focal quarter is excluded. Points are quarter-specific estimates with 95% chair-country-clustered intervals. Panel B separates meetings by resolution adoption. Its no-resolution group can include presidential statements."
+ }
+}
